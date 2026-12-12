@@ -27,5 +27,5 @@ make -C sources check
 %_bindir/shepkin-tracing
 
 %changelog
-* Fri Dec 18 2026 Shepkin V.A. <shepkin@altlinux.org> 1.0-alt1
+* Sat Dec 12 2026 Shepkin V.A. <shepkin@altlinux.org> 1.0-alt1
 - Initial build with syscall injection checks.
