@@ -5,7 +5,7 @@ Summary: Training file operation and signal tracing program
 License: MIT
 Group: Development/Other
 Source: %name-%version.tar.gz
-BuildRequires: gcc make strace
+BuildRequires: gcc make
 Packager: Shepkin V.A. <shepkin@altlinux.org>
 
 %description
